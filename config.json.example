@@ -1,0 +1,28 @@
+{
+  "apim": {
+    "host": "https://apim.empresa.com:8075",
+    "username": "seu_usuario",
+    "password": "sua_senha",
+    "organization": "Nome_da_Organizacao"
+  },
+  "extraction": {
+    "applications": [
+      "NomeAplicacao1",
+      "NomeAplicacao2"
+    ],
+    "output_format": "both",
+    "output_directory": "./extractions",
+    "include_deprecated": false
+  },
+  "api_filters": {
+    "states": ["published", "unpublished"],
+    "versions": [],
+    "tags": []
+  },
+  "output_options": {
+    "include_parameters": true,
+    "include_responses": true,
+    "include_security": true,
+    "group_by_application": true
+  }
+}
